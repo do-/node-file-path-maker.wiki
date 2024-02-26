@@ -25,8 +25,7 @@ const {
   dir,   // `/var/filestore/section/${yyyy}/${mm}/${dd}`, guaranteed to exist
   abs,   // `/var/filestore/section/${yyyy}/${mm}/${dd}/file.ext`
 } = fpm.make (
-  '/var/filestore/section', // root
-  'file.ext'                // base file name
+  'file.ext',              // base file name
+  '/var/filestore/section' // root directory
 )
-
 ```
