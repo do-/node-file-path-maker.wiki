@@ -23,7 +23,7 @@ const fpm = new FilePathMaker ({
 
 const {
   rel,   //                `daily/${yyyy}/${mm}/${dd}/docs/file.ext`
-  dir,   // `/var/filestore/daily/${yyyy}/${mm}/${dd}/docs`, guaranteed to exist
+  dir,   // `/var/filestore/daily/${yyyy}/${mm}/${dd}/docs`
   abs,   // `/var/filestore/daily/${yyyy}/${mm}/${dd}/docs/file.ext`
 } = fpm.make ('file.ext', {pre: 'daily', post: 'docs'})
 ```
@@ -35,3 +35,10 @@ const {
 |`mode` | The newly created directories mode, see [fs.mkdir](https://nodejs.org/docs/latest/api/fs.html#fsmkdirpath-options-callback) |
 |`format ` | Intl.DateTimeFormat () constructor [options](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#options) |
 |`post` | The default value for `post` parameter |
+
+# `make` result properties
+| Name  | Description |
+| ----  | ----------- |
+|`abs`  | The absolute generated path |
+|`rel`  | The generated path relative to `root` |
+|`abs`  | The absolute directory name of the generated path |
