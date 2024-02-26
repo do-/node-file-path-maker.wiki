@@ -35,10 +35,11 @@ const {
 |`format ` | `Intl.DateTimeFormat` constructor [options](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#options) |
 
 # The `make` method
-## named parameters
-| Name  | Description | 
-| ----  | ----------- | 
-|`pre`  |The string to place between the `root` and the date based part
+## parameters
+| Name | Description | Note
+| ----  | ----------- | - |
+| `path` | The path to append last | Mandatory
+| `prefix` | The string to place between the `root` and the date based part | Optional
 
 ## result properties
 | Name  | Description | Note |
