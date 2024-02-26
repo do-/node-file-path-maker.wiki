@@ -4,7 +4,7 @@ Suppose an information system have to store about `N` files per day (hour, secon
 
 In essence, `FilePathMaker` calculates paths like `${yyyy}/${mm}/${dd}/${file}.${ext}` while creating necessary directories on the fly.
 
-Directory layout is customizable via options and class inheritance.
+Directory layout (time granularity etc.) is customizable via options and class inheritance.
 
 # Installation
 ```
