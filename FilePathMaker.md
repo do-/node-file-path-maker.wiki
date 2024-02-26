@@ -6,7 +6,6 @@
 |`root` | The absolute path of a directory containing all `make` results |
 |`mode` | The newly created directories mode, see [fs.mkdir](https://nodejs.org/docs/latest/api/fs.html#fsmkdirpath-options-callback) |
 |`format` | `Intl.DateTimeFormat` constructor [options](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#options) |
-|`post` | The default value for `post` parameter |
 
 # Properties
 They all are copies of eponymous constructor options with the only exception: `format`.
