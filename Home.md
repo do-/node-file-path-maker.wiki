@@ -37,8 +37,8 @@ const {
 |`post` | The default value for `post` parameter |
 
 # `make` result properties
-| Name  | Description |
-| ----  | ----------- |
-|`abs`  | The absolute generated path |
-|`rel`  | The generated path relative to `root` |
-|`abs`  | The absolute directory name of the generated path |
+| Name  | Description | Note |
+| ----  | ----------- | ---- |
+|`abs`  | The absolute generated path | [path.sep](https://nodejs.org/docs/latest/api/path.html#pathsep) as delimiter
+|`dir`  | The absolute directory name of the generated path | guaranteed to exist
+|`rel`  | The generated path relative to `root` | `'/'` as delimiter
