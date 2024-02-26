@@ -1,4 +1,4 @@
-This module offers [FilePathMaker](https://github.com/do-/node-file-path-maker/wiki/FilePathMaker), a utility class to help organizing incoming files in a predictably growing hierarchy.
+This module offers [FilePathMaker](https://github.com/do-/node-file-path-maker/wiki/FilePathMaker), a utility class for organizing incoming files in a predictably growing hierarchy.
 
 Suppose an information system have to store about `N` files per day (hour, second etc.) under a common root. Individual files are never modified, but the retention time is limited to `T` years (months etc.).
 
