@@ -17,7 +17,7 @@ const {FilePathMaker} = require ('file-path-maker')
 
 const fpm = new FilePathMaker ({
   // mode   :  0o777, // as in fs.mkdir        
-  // format :  {year: 'numeric',  month: '2-digit', day: '2-digit'},
+  // format :  {year: 'numeric', month: '2-digit', day: '2-digit'},
 })
 
 const {abs, rel} = fpm.make ('/var/filestore/section', 'file.ext')
