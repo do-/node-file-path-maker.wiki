@@ -1,5 +1,7 @@
 This module offers [FilePathMaker](FilePathMaker), a utility class to help organizing incoming files in a predictably growing hierarchy.
 
+Suppose an information system have to store `N` files per day under the root `/var/filestore/section`. Individual files are never modified, but the retention time is limited to `T` years.
+
 # Installation
 ```
 npm install file-path-maker
