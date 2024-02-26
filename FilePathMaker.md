@@ -1,5 +1,3 @@
-`FilePathMaker` is a class...
-
 # Constructor Options
 | Name  | Description |
 | ----  | ----------- |
