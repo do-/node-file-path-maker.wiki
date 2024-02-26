@@ -2,6 +2,8 @@ This module offers [FilePathMaker](FilePathMaker), a utility class to help organ
 
 Suppose an information system have to store `N` files per day under the root `/var/filestore/section`. Individual files are never modified, but the retention time is limited to `T` years.
 
+In essence [FilePathMaker](https://github.com/do-/node-file-path-maker/wiki/FilePathMaker) lets the applications to store each `file.ext` as `/var/filestore/section/${yyyy}/${mm}/${dd}/file.ext` creating necessary directories on the fly.
+
 # Installation
 ```
 npm install file-path-maker
@@ -17,9 +19,9 @@ const fpm = new FilePathMaker ({
   // format :  {year: 'numeric',  month: '2-digit', day: '2-digit'},
 })
 
-const {abs, rel} = fpm.make ('/var/filestore/section', '1.doc')
-// rel will be `${yyyy}/${mm}/${dd}/1.doc`
-// abs will be `/var/filestore/section/${yyyy}/${mm}/${dd}/1.doc`
+const {abs, rel} = fpm.make ('/var/filestore/section', 'file.ext')
+// rel will be `${yyyy}/${mm}/${dd}/file.ext`
+// abs will be `/var/filestore/section/${yyyy}/${mm}/${dd}/file.ext`
 // `/var/filestore/section/${yyyy}/${mm}/${dd}`, unless existing, will be created
 
 ```
