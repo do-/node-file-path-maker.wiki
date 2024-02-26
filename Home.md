@@ -18,14 +18,13 @@ const fpm = new FilePathMaker ({
      root   :  '/var/filestore',
   // mode   :  0o777, 
   // format :  {year: 'numeric', month: '2-digit', day: '2-digit'},
-  // post   : 'docs'
 })
 
 const {
   rel,   //                `daily/${yyyy}/${mm}/${dd}/docs/file.ext`
   dir,   // `/var/filestore/daily/${yyyy}/${mm}/${dd}/docs`
   abs,   // `/var/filestore/daily/${yyyy}/${mm}/${dd}/docs/file.ext`
-} = fpm.make ('file.ext', {pre: 'daily', post: 'docs'})
+} = fpm.make ('docs/file.ext', 'daily')
 ```
 
 # Constructor Options
@@ -34,14 +33,12 @@ const {
 |`root` | The absolute path of a directory containing all `make` results |
 |`mode` | The newly created directories mode, see [fs.mkdir](https://nodejs.org/docs/latest/api/fs.html#fsmkdirpath-options-callback) |
 |`format ` | `Intl.DateTimeFormat` constructor [options](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#options) |
-|`post` | The default value for `post` parameter |
 
 # The `make` method
 ## named parameters
 | Name  | Description | 
 | ----  | ----------- | 
 |`pre`  |The string to place between the `root` and the date based part
-|`post` |The string to place between the date based part and the file name
 
 ## result properties
 | Name  | Description | Note |
