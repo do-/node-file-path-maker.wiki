@@ -18,7 +18,7 @@ const fpm = new FilePathMaker ({
      root   :  '/var/filestore',
   // mode   :  0o777, 
   // format :  {year: 'numeric', month: '2-digit', day: '2-digit'},
-  // post   : 'docs', // default for `post` argument
+  // post   : 'docs'
 })
 
 const {
@@ -28,9 +28,10 @@ const {
 } = fpm.make ('file.ext', {pre: 'daily', post: 'docs'})
 ```
 
-# Options
+# Constructor Options
 | Name  | Description |
 | ----  | ----------- |
 |`root` | The absolute path of a directory containing all `make` results |
 |`mode` | The newly created directories mode, see [fs.mkdir](https://nodejs.org/docs/latest/api/fs.html#fsmkdirpath-options-callback) |
 |`format ` | Intl.DateTimeFormat () constructor [options](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#options) |
+|`post` | The default value for `post` parameter |
