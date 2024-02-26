@@ -15,6 +15,8 @@ The `format` property is a [Intl.DateTimeFormat](https://developer.mozilla.org/e
 ## `getParts`
 This method returns an array of strings to place between `pre` and `post`.
 
+Implemented via [Intl.DateTimeFormat.prototype.formatToParts()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/formatToParts), filtering out all `'literal'`s.
+
 ## `make`
 ### named parameters
 | Name  | Description | 
