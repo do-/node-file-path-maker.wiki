@@ -22,9 +22,11 @@ const fpm = new FilePathMaker ({
 
 const {
   rel,   //                        `${yyyy}/${mm}/${dd}/file.ext`
+  dir,   // `/var/filestore/section/${yyyy}/${mm}/${dd}`, guaranteed to exist
   abs,   // `/var/filestore/section/${yyyy}/${mm}/${dd}/file.ext`
-} = fpm.make ('/var/filestore/section', 'file.ext')
-
-// `/var/filestore/section/${yyyy}/${mm}/${dd}`, unless existing, will be created
+} = fpm.make (
+  '/var/filestore/section', // root
+  'file.ext'                // base file name
+)
 
 ```
