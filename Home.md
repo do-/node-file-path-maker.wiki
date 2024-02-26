@@ -16,18 +16,15 @@ npm install file-path-maker
 const {FilePathMaker} = require ('file-path-maker')
 
 const fpm = new FilePathMaker ({
+     root   :  '/var/filestore',
   // mode   :  0o777, 
   // format :  {year: 'numeric', month: '2-digit', day: '2-digit'},
-  // root   :  '/var/filestore',
+  // post   : 'docs', // default for `post` argument
 })
 
 const {
-  rel,   //                        `${yyyy}/${mm}/${dd}/file.ext`
-  dir,   // `/var/filestore/section/${yyyy}/${mm}/${dd}`, guaranteed to exist
-  abs,   // `/var/filestore/section/${yyyy}/${mm}/${dd}/file.ext`
-} = fpm.make ({
-//  pre: 'section',
-   base: 'file.ext',
-// post: 'fix',
-})
+  rel,   //                `daily/${yyyy}/${mm}/${dd}/docs/file.ext`
+  dir,   // `/var/filestore/daily/${yyyy}/${mm}/${dd}/docs`, guaranteed to exist
+  abs,   // `/var/filestore/daily/${yyyy}/${mm}/${dd}/docs/file.ext`
+} = fpm.make ('file.ext', {pre: 'daily', post: 'docs'})
 ```
