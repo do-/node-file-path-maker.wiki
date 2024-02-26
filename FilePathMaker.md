@@ -18,11 +18,11 @@ This method returns an array of strings to place between `pre` and `post`.
 Implemented via [Intl.DateTimeFormat.prototype.formatToParts()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/formatToParts), filtering out all `'literal'`s.
 
 ## `make`
-### named parameters
-| Name  | Description | 
-| ----  | ----------- | 
-|`pre`  |The string to place between the `root` and the date based part
-|`post` |The string to place between the date based part and the file name
+## parameters
+| Name | Description | Note
+| ----  | ----------- | - |
+| `path` | The path to append last | Mandatory
+| `prefix` | The string to place between the `root` and the date based part | Optional
 
 ### result properties
 | Name  | Description | Note |
