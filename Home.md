@@ -18,5 +18,6 @@ const fpm = new FilePathMaker ({
 const {abs, rel} = fpm.make ('/var/filestore/section', '1.doc')
 // rel will be `${yyyy}/${mm}/${dd}/1.doc`
 // abs will be `/var/filestore/section/${yyyy}/${mm}/${dd}/1.doc`
+// `/var/filestore/section/${yyyy}/${mm}/${dd}`, unless existing, will be created
 
 ```
