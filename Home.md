@@ -1,4 +1,4 @@
-[FilePathMaker](FilePathMaker)
+This module offers [FilePathMaker](FilePathMaker), a utility class to help organizing incoming files in a predictably growing hierarchy.
 
 # Installation
 ```
