@@ -36,6 +36,12 @@ const {
 |`format ` | Intl.DateTimeFormat () constructor [options](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat#options) |
 |`post` | The default value for `post` parameter |
 
+# `make` named parameters
+| Name  | Description | 
+| ----  | ----------- | 
+|`pre`  |The string to place between the `root` and the date based part
+|`post` |The string to place between the date based part and the file name
+
 # `make` result properties
 | Name  | Description | Note |
 | ----  | ----------- | ---- |
