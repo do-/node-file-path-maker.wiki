@@ -2,7 +2,7 @@ This module offers [FilePathMaker](FilePathMaker), a utility class to help organ
 
 Suppose an information system have to store `N` files per day under the root `/var/filestore/section`. Individual files are never modified, but the retention time is limited to `T` years.
 
-In essence [FilePathMaker](https://github.com/do-/node-file-path-maker/wiki/FilePathMaker) lets the applications to store each `file.ext` as `/var/filestore/section/${yyyy}/${mm}/${dd}/file.ext` creating necessary directories on the fly.
+In essence, [FilePathMaker](https://github.com/do-/node-file-path-maker/wiki/FilePathMaker) lets the applications to store each `file.ext` as `/var/filestore/section/${yyyy}/${mm}/${dd}/file.ext` creating necessary directories on the fly.
 
 # Installation
 ```
