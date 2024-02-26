@@ -45,5 +45,5 @@ const {
 | Name  | Description | Note |
 | ----  | ----------- | ---- |
 |`abs`  | The absolute generated path | [path.sep](https://nodejs.org/docs/latest/api/path.html#pathsep) as delimiter
-|`dir`  | The absolute directory name of the generated path | guaranteed to exist
 |`rel`  | The generated path relative to `root` | `'/'` as delimiter
+|`dir`  | The absolute directory name of the generated path | guaranteed to exist
