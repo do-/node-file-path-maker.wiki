@@ -1,3 +1,5 @@
+`FilePathMaker` is a utility class for organizing incoming files in a predictably growing hierarchy.
+
 # Constructor Options
 | Name  | Description |
 | ----  | ----------- |
