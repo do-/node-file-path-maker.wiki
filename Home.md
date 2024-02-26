@@ -2,11 +2,9 @@ This module offers [FilePathMaker](https://github.com/do-/node-file-path-maker/w
 
 Suppose an information system have to store about `N` files per day (hour, second etc.) under the root `/var/filestore/section`. Individual files are never modified, but the retention time is limited to `T` years (months etc.).
 
-In essence, `FilePathMaker` lets the application to store each `file.ext` as `/var/filestore/section/${yyyy}/${mm}/${dd}/file.ext` creating necessary directories on the fly.
+In essence, `FilePathMaker` calculates paths like `${yyyy}/${mm}/${dd}/${file}.${ext}` while creating necessary directories on the fly.
 
 Directory layout is customizable via options and class inheritance.
-
-`FilePathMaker` does nothing with files' content, only calculate paths and creates directories.
 
 # Installation
 ```
@@ -19,7 +17,6 @@ const {FilePathMaker} = require ('file-path-maker')
 
 const fpm = new FilePathMaker ({
   // mode   :  0o777, // as in fs.mkdir        
-  // locale : 'sv',   // for Intl.DateTimeFormat
   // format :  {year: 'numeric',  month: '2-digit', day: '2-digit'},
 })
 
