@@ -21,7 +21,7 @@ const fpm = new FilePathMaker ({
 })
 
 const {
-  rel,   // `${yyyy}/${mm}/${dd}/file.ext`
+  rel,   //                        `${yyyy}/${mm}/${dd}/file.ext`
   abs,   // `/var/filestore/section/${yyyy}/${mm}/${dd}/file.ext`
 } = fpm.make ('/var/filestore/section', 'file.ext')
 
