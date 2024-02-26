@@ -10,7 +10,6 @@ The directory layout (time granularity etc.) is customizable via options and cla
 ```
 npm install file-path-maker
 ```
-
 # Usage
 ```js
 const {FilePathMaker} = require ('file-path-maker')
