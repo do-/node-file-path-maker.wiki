@@ -27,3 +27,9 @@ const {
   abs,   // `/var/filestore/daily/${yyyy}/${mm}/${dd}/docs/file.ext`
 } = fpm.make ('file.ext', {pre: 'daily', post: 'docs'})
 ```
+
+# Options
+| Name  | Description |
+| ----  | ----------- |
+|`root` | The absolute path of a directory containing all `make` results |
+|`mode` | The newly created directories mode, see [fs.mkdir](https://nodejs.org/docs/latest/api/fs.html#fsmkdirpath-options-callback) |
