@@ -2,6 +2,8 @@
 
 Suppose an information system have to store about `N` files per day (hour, second etc.) in arbitrary directories under a common root. Once written, files are never modified, but their retention time is limited to `T` years (months etc.) after which all expired content should be deleted or compressed, moved to other media and so on.
 
+The obvious solution for this is to have one directory per year, subdivided by month etc. The total number of levels (== time granularity) depends on the  flow rate, retention time and file system capabilities.
+
 To implement such file store, one may use a `FilePathMaker` object which `make` method calculates paths like `${root}/.../${yyyy}/${mm}/${dd}/.../${file}.${ext}` while creating necessary directories on the fly.
 
 The directory layout (time granularity etc.) is customizable via options and class inheritance.
