@@ -6,7 +6,7 @@ Suppose an information system have to store about `N` files per day (hour, secon
 
 The obvious solution for this is to have one directory per year, subdivided by month etc. Leaf directories correspond to the smallest time unit in use. They should contain the greatest number of files comfortable to work with at once. The exact choice depends on the flow rate, the retention time and the file system capabilities.
 
-To implement such logic, `file-path-maker` provides the `FilePathMaker` class with the single API method called `make` that calculates paths like `${root}/.../${yyyy}/${mm}/${dd}/.../${file}.${ext}` while creating necessary directories on the fly.
+To implement such logic, `file-path-maker` provides the `FilePathMaker` class with the single API method called `make` that calculates paths like `${root}/${prefix}/${yyyy}/${mm}/${dd}/.../${file}.${ext}` while creating necessary directories on the fly.
 
 # Installation
 ```
@@ -53,3 +53,5 @@ const {
 # Limitations
 
 `file-path-maker` never checks for existing files nor path uniqueness. Subsequent `make ('1.txt')` calls may very well give identical results, so writing different content by those path will lead to data loss. It's up to the application to implement necessary checks, locking, using globally unique names and so on.
+
+The `make ()` method is synchronous and uses [fs.mkdirSync](https://nodejs.org/docs/latest/api/fs.html#fsmkdirsyncpath-options) internally. Potentially, this may lead to some performance issues.
