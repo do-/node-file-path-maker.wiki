@@ -6,9 +6,7 @@ Suppose an information system have to store about `N` files per day (hour, secon
 
 The obvious solution for this is to have one directory per year, subdivided by month etc. Leaf directories correspond to the smallest time unit in use. They should contain the greatest number of files comfortable to work with at once. The exact choice depends on the flow rate, the retention time and the file system capabilities.
 
-To implement such file store, one may use a `FilePathMaker` object which `make` method calculates paths like `${root}/.../${yyyy}/${mm}/${dd}/.../${file}.${ext}` while creating necessary directories on the fly.
-
-The directory layout (time granularity etc.) is customizable via options and class inheritance.
+To implement such logic, `file-path-maker` provides the `FilePathMaker` class with the single API method called `make` that calculates paths like `${root}/.../${yyyy}/${mm}/${dd}/.../${file}.${ext}` while creating necessary directories on the fly.
 
 # Installation
 ```
