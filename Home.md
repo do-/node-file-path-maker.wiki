@@ -1,6 +1,6 @@
 `file-path-maker` is a module for node.js based server applications to store steady flows of incoming files in predictably growing trees of directories.
 
-Suppose an information system have to store about `N` files per day (hour, second etc.) in arbitrary directories under a common root. Individual files are never modified, but the retention time is limited to `T` years (months etc.).
+Suppose an information system have to store about `N` files per day (hour, second etc.) in arbitrary directories under a common root. Individual files are never modified, but the retention time is limited to `T` years (months etc.) after which all expired files should be deleted or compressed, moved to other media and so on.
 
 To implement such file store, one may use a `FilePathMaker` object which `make` method calculates paths like `${root}/.../${yyyy}/${mm}/${dd}/.../${file}.${ext}` while creating necessary directories on the fly.
 
