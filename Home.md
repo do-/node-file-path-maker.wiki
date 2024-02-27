@@ -54,4 +54,4 @@ const {
 
 # Limitations
 
-`file-path-maker` never checks for existing files / path uniqueness. Subsequent calls `make ('1.txt')` calls may very well give identical results, so writing different content by those path will lead to data loss. It's up to the application to implement necessary checks, locking, using globally unique names and so on.
+`file-path-maker` never checks for existing files / path uniqueness. Subsequent `make ('1.txt')` calls may very well give identical results, so writing different content by those path will lead to data loss. It's up to the application to implement necessary checks, locking, using globally unique names and so on.
