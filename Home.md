@@ -51,3 +51,7 @@ const {
 |`abs`  | The absolute generated path | [path.sep](https://nodejs.org/docs/latest/api/path.html#pathsep) as delimiter
 |`rel`  | The generated path relative to `root` | `'/'` as delimiter
 |`dir`  | The absolute directory name of the generated path | guaranteed to exist
+
+# Limitations
+
+`file-path-maker` never checks for existing files / path uniqueness. Subsequent calls `make ('1.txt')` calls may very well give identical results, so writing different content by those path will lead to data loss. It's up to the application to implement necessary checks, locking, using globally unique names and so on.
